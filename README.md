@@ -52,7 +52,7 @@ Run the following scripts in order using `.\.venv\Scripts\python.exe .\<filename
 10. `07_generate_promotion_experiment.py`
 11. `08_generate_dashboard.py`
 
-Scripts use the supplied workbook's assumptions and reference tables; they do not build the workbook from scratch. Generation replaces dedicated outputs after verification and retains backups. Rerunning the dashboard generator overwrites manual chart refinements. Open Excel to recalculate formulas. Full clean-clone reproducibility should be checked before release.
+Scripts use the supplied workbook's assumptions and reference tables; they do not build the workbook from scratch. Generation replaces dedicated outputs after verification and retains backups. Rerunning the dashboard generator overwrites manual chart refinements. Open Excel to recalculate formulas. End-to-end reproducibility was verified on 6 December 2026 using a fresh copy of the publication workbook and an isolated Python environment. All 11 modules passed uninterrupted execution and internal validation. See the UAT report for regression evidence and limitations.
 
 The supplied workbook contains the model structure, assumptions and reference tables required for regeneration. Execute the Python scripts in the documented dependency order. The analytical outputs have been reproduced in an isolated Python environment. Manual dashboard presentation refinements are retained in the distributed workbook but may differ following regeneration.
 
@@ -76,4 +76,7 @@ Copyright (c) 2026 Sebast Fock.
 See [LICENSE](LICENSE) for details.
 
 ## Author
-Sebast Fock — independent business analytics portfolio project. See repository licensing terms when published.
+
+Sebast Fock — independent business analytics portfolio project. This case study demonstrates analytical modelling, Python automation, financial optimisation, decision-support design and user acceptance testing.
+
+Licensing terms are provided in the repository's LICENSE file.
