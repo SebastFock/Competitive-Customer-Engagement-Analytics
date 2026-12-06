@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+Backups/
+*_temp.xlsx
+~$*.xlsx
+Promotion_Experiment_*.csv
+.env
+.env.*
